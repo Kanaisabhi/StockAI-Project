@@ -1,0 +1,39 @@
+{
+  "name": "Portfolio",
+  "type": "object",
+  "properties": {
+    "stock_symbol": {
+      "type": "string"
+    },
+    "company_name": {
+      "type": "string"
+    },
+    "shares": {
+      "type": "number"
+    },
+    "purchase_price": {
+      "type": "number"
+    },
+    "purchase_date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "current_price": {
+      "type": "number"
+    },
+    "current_value": {
+      "type": "number"
+    },
+    "profit_loss": {
+      "type": "number"
+    },
+    "profit_loss_percent": {
+      "type": "number"
+    },
+    "transaction_type": {
+      "type": "string",
+      "enum": ["buy", "sell"]
+    }
+  },
+  "required": ["stock_symbol", "shares", "purchase_price"]
+}

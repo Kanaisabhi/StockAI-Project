@@ -1,0 +1,42 @@
+{
+  "name": "Alert",
+  "type": "object",
+  "properties": {
+    "stock_symbol": {
+      "type": "string"
+    },
+    "alert_type": {
+      "type": "string",
+      "enum": [
+        "price_above",
+        "price_below",
+        "predicted_price_above",
+        "predicted_price_below",
+        "sentiment_change"
+      ]
+    },
+    "threshold_value": {
+      "type": "number"
+    },
+    "confidence_threshold": {
+      "type": "number"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    },
+    "triggered": {
+      "type": "boolean",
+      "default": false
+    },
+    "triggered_date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "notification_sent": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": ["stock_symbol", "alert_type"]
+}

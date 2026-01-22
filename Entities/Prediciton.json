@@ -1,0 +1,54 @@
+{
+  "name": "Prediction",
+  "type": "object",
+  "properties": {
+    "stock_symbol": {
+      "type": "string"
+    },
+    "current_price": {
+      "type": "number"
+    },
+    "predicted_price": {
+      "type": "number"
+    },
+    "prediction_days": {
+      "type": "number",
+      "default": 7
+    },
+    "confidence_score": {
+      "type": "number"
+    },
+    "model_type": {
+      "type": "string",
+      "enum": ["lstm", "xgboost", "ensemble"]
+    },
+    "rmse": {
+      "type": "number"
+    },
+    "mae": {
+      "type": "number"
+    },
+    "r_squared": {
+      "type": "number"
+    },
+    "prediction_date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "features_used": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "importance": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  },
+  "required": ["stock_symbol"]
+}

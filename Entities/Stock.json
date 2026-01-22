@@ -1,0 +1,42 @@
+{
+  "name": "Stock",
+  "type": "object",
+  "properties": {
+    "symbol": {
+      "type": "string",
+      "description": "Stock ticker symbol"
+    },
+    "company_name": {
+      "type": "string"
+    },
+    "current_price": {
+      "type": "number"
+    },
+    "price_change": {
+      "type": "number"
+    },
+    "price_change_percent": {
+      "type": "number"
+    },
+    "volume": {
+      "type": "number"
+    },
+    "market_cap": {
+      "type": "number"
+    },
+    "sector": {
+      "type": "string"
+    },
+    "is_tracked": {
+      "type": "boolean",
+      "default": true
+    },
+    "last_updated": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "symbol"
+  ]
+}

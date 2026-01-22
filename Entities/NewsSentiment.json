@@ -1,0 +1,60 @@
+{
+  "name": "NewsSentiment",
+  "type": "object",
+  "properties": {
+    "stock_symbol": {
+      "type": "string"
+    },
+    "headline": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    },
+    "published_date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "sentiment_score": {
+      "type": "number",
+      "description": "Range from -1 (negative) to 1 (positive)"
+    },
+    "sentiment_label": {
+      "type": "string",
+      "enum": ["positive", "negative", "neutral"]
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "entities": {
+      "type": "object",
+      "properties": {
+        "companies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "sectors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "financial_terms": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "required": ["stock_symbol", "headline"]
+}
